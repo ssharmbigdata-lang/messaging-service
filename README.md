@@ -7,8 +7,8 @@ A small REST API for direct messages. It uses Python's standard library and SQLi
 Requires Python 3.9 or newer.
 
 ```sh
-git clone <repository-url>
-cd build
+git clone <repository-url> messaging-service
+cd messaging-service
 python3 run.py
 ```
 
