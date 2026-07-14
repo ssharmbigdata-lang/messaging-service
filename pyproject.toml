@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "messaging-service"
 version = "0.1.0"
 description = "A small one-to-one messaging REST API"
-requires-python = ">=3.11"
+requires-python = ">=3.9"
 
 [tool.unittest]
 start-directory = "tests"
